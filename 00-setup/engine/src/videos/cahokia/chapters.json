@@ -158,9 +158,9 @@
    ],
    "prints": [
     {
-     "src": "cahokia_aerial.jpg",
-     "aspect": 1.334,
-     "w": 907,
+     "src": "ai/recon_city_dawn.jpeg",
+     "aspect": 1.778,
+     "w": 960,
      "t": 0.0,
      "r": -2.4,
      "pos": [
@@ -179,14 +179,14 @@
        "text": "CAHOKIA",
        "dt": 0.5,
        "dx": 0,
-       "dy": 714,
+       "dy": 574,
        "size": 40
       },
       {
        "text": "A city bigger than London",
        "dt": 0.95,
        "dx": 0,
-       "dy": 762,
+       "dy": 622,
        "size": 26
       }
      ]
@@ -265,8 +265,8 @@
     {
      "text": "ON THE MISSISSIPPI",
      "t": 1.2,
-     "x": 446,
-     "y": 1640,
+     "x": 420,
+     "y": 1570,
      "size": 52,
      "color": "red"
     },
@@ -524,9 +524,9 @@
    ],
    "prints": [
     {
-     "src": "monks_mound.jpg",
-     "aspect": 1.333,
-     "w": 906,
+     "src": "ai/recon_monks_mound.jpeg",
+     "aspect": 1.778,
+     "w": 960,
      "t": 26.95,
      "r": -2.4,
      "pos": [
@@ -545,14 +545,14 @@
        "text": "MONK'S MOUND",
        "dt": 0.5,
        "dx": 0,
-       "dy": 714,
+       "dy": 574,
        "size": 40
       },
       {
        "text": "100 feet tall / 14 acres at the base",
        "dt": 0.95,
        "dx": 0,
-       "dy": 762,
+       "dy": 622,
        "size": 26
       }
      ]
@@ -887,9 +887,9 @@
    ],
    "prints": [
     {
-     "src": "cahokia_pottery.jpg",
-     "aspect": 1.333,
-     "w": 906,
+     "src": "ai/recon_plaza_life.jpeg",
+     "aspect": 1.778,
+     "w": 960,
      "t": 0.0,
      "r": -2.4,
      "pos": [
@@ -908,14 +908,14 @@
        "text": "A CAPITAL",
        "dt": 0.5,
        "dx": 0,
-       "dy": 714,
+       "dy": 574,
        "size": 40
       },
       {
        "text": "A ruler, priests, artisans, farmers",
        "dt": 0.95,
        "dx": 0,
-       "dy": 762,
+       "dy": 622,
        "size": 26
       }
      ]
@@ -955,9 +955,9 @@
      ]
     },
     {
-     "src": "woodhenge.jpg",
-     "aspect": 1.333,
-     "w": 906,
+     "src": "ai/recon_woodhenge.jpeg",
+     "aspect": 1.778,
+     "w": 960,
      "t": 36.3,
      "r": -2.4,
      "pos": [
@@ -976,14 +976,14 @@
        "text": "WOODHENGE",
        "dt": 0.5,
        "dx": 0,
-       "dy": 714,
+       "dy": 574,
        "size": 40
       },
       {
        "text": "A ring of posts tracking the sun",
        "dt": 0.95,
        "dx": 0,
-       "dy": 762,
+       "dy": 622,
        "size": 26
       }
      ]
@@ -1532,8 +1532,8 @@
    ],
    "prints": [
     {
-     "src": "cahokia_stockade.jpg",
-     "aspect": 1.973,
+     "src": "ai/recon_collapse.jpeg",
+     "aspect": 1.778,
      "w": 960,
      "t": 0.0,
      "r": -2.4,
@@ -1553,14 +1553,14 @@
        "text": "THE END",
        "dt": 0.5,
        "dx": 0,
-       "dy": 521,
+       "dy": 574,
        "size": 40
       },
       {
        "text": "The city empties within two centuries",
        "dt": 0.95,
        "dx": 0,
-       "dy": 569,
+       "dy": 622,
        "size": 26
       }
      ]
