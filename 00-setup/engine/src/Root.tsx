@@ -1,5 +1,6 @@
 import React from "react";
 import {Composition} from "remotion";
+import { RomeTestVideo } from "./videos/rome-test/Video";
 import { CahokiaVideo } from "./videos/cahokia/Video";
 import { SeaPeoplesVideo } from "./videos/sea-peoples/Video";
 import { GreatPyramidVideo } from "./videos/great-pyramid/Video";
