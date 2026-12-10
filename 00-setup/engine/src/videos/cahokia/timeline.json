@@ -1,0 +1,484 @@
+{
+ "fps": 30,
+ "duration": 375.76,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 0.5,
+   "text": "THE CITY ON THE MISSISSIPPI",
+   "cps": 16,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 9.419,
+   "text": "THEN EVERYONE LEFT",
+   "cps": 16,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 14.04,
+   "text": "ON THE MISSISSIPPI",
+   "cps": 16,
+   "ding": true
+  },
+  "t4": {
+   "kind": "type",
+   "t": 19.141,
+   "text": "80 MOUNDS STILL STAND",
+   "cps": 16,
+   "ding": true
+  },
+  "t5": {
+   "kind": "type",
+   "t": 25.92,
+   "text": "THEY THINK THEY'RE JUST HILLS",
+   "cps": 16,
+   "ding": true
+  },
+  "t6": {
+   "kind": "type",
+   "t": 33.549,
+   "text": "THE FIRST TRUE CITY IN NORTH AMERICA",
+   "cps": 16,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 40.3,
+   "text": "OVER THE NEXT FEW MINUTES",
+   "cps": 16,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 48.215,
+   "text": "SINGLE QUESTION THAT A HUNDRED YEARS",
+   "cps": 16,
+   "ding": true
+  },
+  "r9": {
+   "kind": "roll",
+   "t": 52.87,
+   "t2": 53.67,
+   "from": 900,
+   "to": 1100
+  },
+  "t10": {
+   "kind": "type",
+   "t": 65.88,
+   "text": "BIGGER THAN LONDON, PARIS",
+   "cps": 16,
+   "ding": true
+  },
+  "t11": {
+   "kind": "type",
+   "t": 73.11,
+   "text": "ONE OF THE LARGEST CITIES ON",
+   "cps": 16,
+   "ding": true
+  },
+  "t12": {
+   "kind": "type",
+   "t": 80.32,
+   "text": "MONK'S MOUND  /  100 FT",
+   "cps": 16,
+   "ding": true
+  },
+  "t13": {
+   "kind": "type",
+   "t": 85.071,
+   "text": "14 ACRES AT THE BASE",
+   "cps": 16,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 90.842,
+   "text": "BUILT THE HARD WAY",
+   "cps": 16,
+   "ding": true
+  },
+  "t15": {
+   "kind": "type",
+   "t": 96.6,
+   "text": "HERE IS THE PART THAT SHOULD",
+   "cps": 16,
+   "ding": true
+  },
+  "t16": {
+   "kind": "type",
+   "t": 107.379,
+   "text": "PLANNERS AND ENGINEERS",
+   "cps": 16,
+   "ding": true
+  },
+  "t17": {
+   "kind": "type",
+   "t": 112.451,
+   "text": "HALF A MILLION M3 BY HAND",
+   "cps": 16,
+   "ding": true
+  },
+  "t18": {
+   "kind": "type",
+   "t": 117.51,
+   "text": "AMERICAN PRAIRIE",
+   "cps": 16,
+   "ding": true
+  },
+  "t19": {
+   "kind": "type",
+   "t": 119.57,
+   "text": "A CAPITAL, NOT A CAMP",
+   "cps": 16,
+   "ding": true
+  },
+  "t20": {
+   "kind": "type",
+   "t": 124.971,
+   "text": "EITHER WAY",
+   "cps": 16,
+   "ding": true
+  },
+  "t21": {
+   "kind": "type",
+   "t": 130.959,
+   "text": "WEAVERS AND PRIESTS",
+   "cps": 16,
+   "ding": true
+  },
+  "t22": {
+   "kind": "type",
+   "t": 137.338,
+   "text": "COPPER  /  MICA  /  SHARK TEETH",
+   "cps": 16,
+   "ding": true
+  },
+  "t23": {
+   "kind": "type",
+   "t": 144.638,
+   "text": "SHEETS OF MICA FROM THE APPALACHIAN",
+   "cps": 16,
+   "ding": true
+  },
+  "t24": {
+   "kind": "type",
+   "t": 152.329,
+   "text": "GOODS TRAVELLING 1,000 MILES",
+   "cps": 16,
+   "ding": true
+  },
+  "t25": {
+   "kind": "type",
+   "t": 155.87,
+   "text": "WOODHENGE  /  A CALENDAR",
+   "cps": 16,
+   "ding": true
+  },
+  "t26": {
+   "kind": "type",
+   "t": 161.787,
+   "text": "ARRANGED SO PRECISELY THAT ARCHAEOLOGISTS CALL",
+   "cps": 16,
+   "ding": true
+  },
+  "t27": {
+   "kind": "type",
+   "t": 167.457,
+   "text": "SUN. SOLSTICES. EQUINOXES.",
+   "cps": 16,
+   "ding": true
+  },
+  "t28": {
+   "kind": "type",
+   "t": 179.334,
+   "text": "POWER COULD BE TAKEN",
+   "cps": 16,
+   "ding": true
+  },
+  "t29": {
+   "kind": "type",
+   "t": 184.84,
+   "text": "NINETEEN SIXTY EIGHT",
+   "cps": 16,
+   "ding": true
+  },
+  "t30": {
+   "kind": "type",
+   "t": 185.091,
+   "text": "MOUND 72",
+   "cps": 16,
+   "ding": true
+  },
+  "t31": {
+   "kind": "type",
+   "t": 199.434,
+   "text": "20,000 SHELL BEADS",
+   "cps": 16,
+   "ding": true
+  },
+  "t32": {
+   "kind": "type",
+   "t": 208.778,
+   "text": "50 BURIED TO ACCOMPANY HIM",
+   "cps": 16,
+   "ding": true
+  },
+  "t33": {
+   "kind": "type",
+   "t": 219.27,
+   "text": "THEY WERE AN OFFERING",
+   "cps": 16,
+   "ding": true
+  },
+  "t34": {
+   "kind": "type",
+   "t": 222.443,
+   "text": "HUMAN SACRIFICE",
+   "cps": 16,
+   "ding": true
+  },
+  "t35": {
+   "kind": "type",
+   "t": 230.685,
+   "text": "NO PEACEABLE VILLAGE",
+   "cps": 16,
+   "ding": true
+  },
+  "t36": {
+   "kind": "type",
+   "t": 239.752,
+   "text": "RICH. POWERFUL. RUTHLESS.",
+   "cps": 16,
+   "ding": true
+  },
+  "t37": {
+   "kind": "type",
+   "t": 246.85,
+   "text": "THE END OF CAHOKIA",
+   "cps": 16,
+   "ding": true
+  },
+  "r38": {
+   "kind": "roll",
+   "t": 251.214,
+   "t2": 252.014,
+   "from": 900,
+   "to": 1150
+  },
+  "t39": {
+   "kind": "type",
+   "t": 255.783,
+   "text": "THE FORESTS WERE GONE",
+   "cps": 16,
+   "ding": true
+  },
+  "t40": {
+   "kind": "type",
+   "t": 263.427,
+   "text": "THE FIELDS ERODED",
+   "cps": 16,
+   "ding": true
+  },
+  "r41": {
+   "kind": "roll",
+   "t": 273.51,
+   "t2": 274.31,
+   "from": 900,
+   "to": 1350
+  },
+  "t42": {
+   "kind": "type",
+   "t": 281.902,
+   "text": "WHEN A CITY DIES",
+   "cps": 16,
+   "ding": true
+  },
+  "t43": {
+   "kind": "type",
+   "t": 287.694,
+   "text": "WRECKAGE OF AN INVASION",
+   "cps": 16,
+   "ding": true
+  },
+  "t44": {
+   "kind": "type",
+   "t": 295.666,
+   "text": "NO CONQUERING ARMY",
+   "cps": 16,
+   "ding": true
+  },
+  "t45": {
+   "kind": "type",
+   "t": 302.344,
+   "text": "OR WHAT THEY WERE FLEEING",
+   "cps": 16,
+   "ding": true
+  },
+  "t46": {
+   "kind": "type",
+   "t": 311.23,
+   "text": "THE HONEST ANSWER: NOBODY KNOWS",
+   "cps": 16,
+   "ding": true
+  },
+  "t47": {
+   "kind": "type",
+   "t": 317.78,
+   "text": "DROUGHT. COLLAPSE. UPHEAVAL.",
+   "cps": 16,
+   "ding": true
+  },
+  "t48": {
+   "kind": "type",
+   "t": 323.726,
+   "text": "POLITICAL UPHEAVAL AND VIOLENCE",
+   "cps": 16,
+   "ding": true
+  },
+  "t49": {
+   "kind": "type",
+   "t": 334.33,
+   "text": "ITS REAL NAME IS LOST",
+   "cps": 16,
+   "ding": true
+  },
+  "t50": {
+   "kind": "type",
+   "t": 339.483,
+   "text": "NAMED AFTER A LATER TRIBE",
+   "cps": 16,
+   "ding": true
+  },
+  "t51": {
+   "kind": "type",
+   "t": 345.142,
+   "text": "LONG AFTER THE BUILDERS WERE GONE",
+   "cps": 16,
+   "ding": true
+  },
+  "t52": {
+   "kind": "type",
+   "t": 353.716,
+   "text": "PEOPLE WHO BUILT",
+   "cps": 16,
+   "ding": true
+  },
+  "t53": {
+   "kind": "type",
+   "t": 359.94,
+   "text": "NOT ALIENS. NOT MAGIC.",
+   "cps": 16,
+   "ding": true
+  },
+  "t54": {
+   "kind": "type",
+   "t": 365.04,
+   "text": "FULL BLOWN CIVILISATION",
+   "cps": 16,
+   "ding": true
+  },
+  "t55": {
+   "kind": "type",
+   "t": 373.217,
+   "text": "800 YEARS OF GUESSING",
+   "cps": 16,
+   "ding": true
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 0.0,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 13.49,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 18.59,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 52.87,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 79.77,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 106.83,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 119.02,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 136.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 155.32,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 184.54,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 218.72,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 239.2,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 246.3,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 251.21,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 273.51,
+   "name": "boom",
+   "gain": -19
+  },
+  {
+   "t": 333.78,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 372.67,
+   "name": "paper",
+   "gain": -17
+  }
+ ]
+}
