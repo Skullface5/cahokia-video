@@ -4,455 +4,350 @@
  "ev": {
   "t1": {
    "kind": "type",
-   "t": 0.7,
+   "t": 2.4,
    "text": "AROUND ELEVEN SEVENTY SEVEN BEFORE CHRIST",
    "cps": 30,
    "ding": true
   },
   "t2": {
    "kind": "type",
-   "t": 8.1,
-   "text": "STRING OF KINGDOMS ALL ALONG THE",
+   "t": 9.4,
+   "text": "AROUND ELEVEN SEVENTY SEVEN BEFORE CHRIST",
    "cps": 30,
    "ding": true
   },
   "t3": {
    "kind": "type",
-   "t": 22.04,
-   "text": "THEN WITHIN A SINGLE GENERATION THE",
+   "t": 16.4,
+   "text": "STRING OF KINGDOMS ALL ALONG THE",
    "cps": 30,
    "ding": true
   },
   "t4": {
    "kind": "type",
-   "t": 27.31,
-   "text": "ONE KINGDOM COLLAPSING",
+   "t": 23.4,
+   "text": "THEN WITHIN A SINGLE GENERATION THE",
    "cps": 30,
    "ding": true
   },
   "t5": {
    "kind": "type",
-   "t": 28.67,
+   "t": 30.4,
    "text": "ALMOST ALL OF THEM AT MORE",
    "cps": 30,
    "ding": true
   },
   "t6": {
    "kind": "type",
-   "t": 31.89,
-   "text": "CITIES BURN TO THE GROUND",
+   "t": 37.4,
+   "text": "TRADE ROUTES THAT CARRIED TIN COPPER",
    "cps": 30,
    "ding": true
   },
   "t7": {
    "kind": "type",
-   "t": 32.6,
-   "text": "TRADE ROUTES THAT CARRIED TIN COPPER",
+   "t": 44.4,
+   "text": "ONLY PEOPLE WHO LEFT US ANY",
    "cps": 30,
    "ding": true
   },
   "t8": {
    "kind": "type",
-   "t": 37.43,
-   "text": "WRITING VANISHES FROM GREECE FOR FOUR",
+   "t": 51.4,
+   "text": "ONLY PEOPLE WHO LEFT US ANY",
    "cps": 30,
    "ding": true
   },
   "t9": {
    "kind": "type",
-   "t": 43.31,
-   "text": "ONLY PEOPLE WHO LEFT US ANY",
+   "t": 58.4,
+   "text": "WALLS OF HIS TEMPLE AT A",
    "cps": 30,
    "ding": true
   },
   "t10": {
    "kind": "type",
-   "t": 51.79,
-   "text": "WALLS OF HIS TEMPLE AT A",
+   "t": 65.4,
+   "text": "ENEMIES ARRIVE IN BOATS WITH FEATHERED",
    "cps": 30,
    "ding": true
   },
   "t11": {
    "kind": "type",
-   "t": 62.14,
-   "text": "ENEMIES ARRIVE IN BOATS WITH FEATHERED",
+   "t": 72.44,
+   "text": "ARMY",
    "cps": 30,
    "ding": true
   },
   "t12": {
    "kind": "type",
-   "t": 70.74,
-   "text": "ARMY",
+   "t": 79.44,
+   "text": "EGYPTIAN SCRIBES CALLED THEM THE SEA",
    "cps": 30,
    "ding": true
   },
   "t13": {
    "kind": "type",
-   "t": 71.94,
-   "text": "WHOLE PEOPLE ON THE MOVE ON",
+   "t": 86.44,
+   "text": "THEIR LABELS",
    "cps": 30,
    "ding": true
   },
   "t14": {
    "kind": "type",
-   "t": 74.76,
-   "text": "EGYPTIAN SCRIBES CALLED THEM THE SEA",
+   "t": 93.44,
+   "text": "WHO THEY REALLY WERE WHERE THEY",
    "cps": 30,
    "ding": true
   },
   "t15": {
    "kind": "type",
-   "t": 78.31,
-   "text": "CAN EVEN READ SOME OF THE",
+   "t": 100.44,
+   "text": "CARVING HE DOES WIN",
    "cps": 30,
    "ding": true
   },
   "t16": {
    "kind": "type",
-   "t": 86.54,
-   "text": "THEIR LABELS",
+   "t": 107.44,
+   "text": "HERE IS THE TWIST THAT MAKES",
    "cps": 30,
    "ding": true
   },
   "t17": {
    "kind": "type",
-   "t": 89.29,
-   "text": "WHO THEY REALLY WERE WHERE THEY",
+   "t": 114.44,
+   "text": "LOOK AT WHAT HAPPENED TO THE",
    "cps": 30,
    "ding": true
   },
   "t18": {
    "kind": "type",
-   "t": 94.83,
-   "text": "RAMESSES CLAIMS A CRUSHING TOTAL VICTORY",
+   "t": 123.9,
+   "text": "ARCHAEOLOGISTS FOUND ONE OF ITS FINAL",
    "cps": 30,
    "ding": true
   },
   "t19": {
    "kind": "type",
-   "t": 99.15,
-   "text": "CARVING HE DOES WIN",
+   "t": 130.9,
+   "text": "ARCHAEOLOGISTS FOUND ONE OF ITS FINAL",
    "cps": 30,
    "ding": true
   },
   "t20": {
    "kind": "type",
-   "t": 100.66,
-   "text": "HERE IS THE TWIST THAT MAKES",
+   "t": 137.9,
+   "text": "HITTITE EMPIRE A SUPERPOWER THAT HAD",
    "cps": 30,
    "ding": true
   },
   "t21": {
    "kind": "type",
-   "t": 112.41,
-   "text": "LOOK AT WHAT HAPPENED TO THE",
+   "t": 144.9,
+   "text": "MYCENAEAN GREECE BURNED",
    "cps": 30,
    "ding": true
   },
   "t22": {
    "kind": "type",
-   "t": 114.3,
-   "text": "UGARIT ONE OF THE RICHEST TRADING",
+   "t": 151.9,
+   "text": "ONE CITY WAS SACKED",
    "cps": 30,
    "ding": true
   },
   "t23": {
    "kind": "type",
-   "t": 122.2,
-   "text": "ARCHAEOLOGISTS FOUND ONE OF ITS FINAL",
+   "t": 158.9,
+   "text": "ARMY CAN TAKE A CITY",
    "cps": 30,
    "ding": true
   },
   "t24": {
    "kind": "type",
-   "t": 133.36,
-   "text": "REPLY NEVER CAME",
+   "t": 165.93,
+   "text": "SOMETHING MUCH BIGGER WAS HAPPENING SOMETHING",
    "cps": 30,
    "ding": true
   },
   "t25": {
    "kind": "type",
-   "t": 135.69,
-   "text": "HITTITE EMPIRE A SUPERPOWER THAT HAD",
+   "t": 172.93,
+   "text": "MODERN SCIENCE HAS GIVEN US NEW",
    "cps": 30,
    "ding": true
   },
   "t26": {
    "kind": "type",
-   "t": 143.08,
-   "text": "MYCENAEAN GREECE BURNED",
+   "t": 179.93,
+   "text": "MODERN SCIENCE HAS GIVEN US NEW",
    "cps": 30,
    "ding": true
   },
   "t27": {
    "kind": "type",
-   "t": 144.89,
-   "text": "GREAT PALACES OF CRETE AND THE",
+   "t": 186.93,
+   "text": "SEDIMENT CORES DRILLED FROM THE BED",
    "cps": 30,
    "ding": true
   },
   "t28": {
    "kind": "type",
-   "t": 151.0,
-   "text": "ONE CITY WAS SACKED",
+   "t": 193.93,
+   "text": "WORLD WITH NO GRAIN RESERVES AND",
    "cps": 30,
    "ding": true
   },
   "t29": {
    "kind": "type",
-   "t": 153.4,
-   "text": "WHOLE WORLD OF CITIES ALL AT",
+   "t": 200.93,
+   "text": "CROPS FAIL",
    "cps": 30,
    "ding": true
   },
   "t30": {
    "kind": "type",
-   "t": 154.9,
-   "text": "WHICH TELLS YOU SOMETHING IMPORTANT",
+   "t": 207.93,
+   "text": "HITTITE EMPIRE WE NOW KNOW FROM",
    "cps": 30,
    "ding": true
   },
   "t31": {
    "kind": "type",
-   "t": 157.04,
-   "text": "ARMY CAN TAKE A CITY",
+   "t": 214.93,
+   "text": "WHICH FLIPS THE WHOLE PICTURE",
    "cps": 30,
    "ding": true
   },
   "t32": {
    "kind": "type",
-   "t": 159.11,
-   "text": "NO ARMY TAKES AN ENTIRE CIVILISATION",
+   "t": 221.93,
+   "text": "FLEETS OF SEA PEOPLES IN THE",
    "cps": 30,
    "ding": true
   },
   "t33": {
    "kind": "type",
-   "t": 164.23,
-   "text": "SOMETHING MUCH BIGGER WAS HAPPENING SOMETHING",
+   "t": 228.93,
+   "text": "MAY HAVE BEEN STARVING PEOPLE",
    "cps": 30,
    "ding": true
   },
   "t34": {
    "kind": "type",
-   "t": 172.63,
-   "text": "MODERN SCIENCE HAS GIVEN US NEW",
+   "t": 234.98,
+   "text": "THERE IS ONE MORE CLUE AND",
    "cps": 30,
    "ding": true
   },
   "t35": {
    "kind": "type",
-   "t": 176.26,
-   "text": "SEDIMENT CORES DRILLED FROM THE BED",
+   "t": 241.98,
+   "text": "MANY OF THE DESTROYED CITIES SHOW",
    "cps": 30,
    "ding": true
   },
   "t36": {
    "kind": "type",
-   "t": 194.51,
-   "text": "WORLD WITH NO GRAIN RESERVES AND",
+   "t": 248.98,
+   "text": "SOME GEOLOGISTS HAVE PROPOSED AN EARTHQUAKE",
    "cps": 30,
    "ding": true
   },
   "t37": {
    "kind": "type",
-   "t": 202.26,
-   "text": "CROPS FAIL",
+   "t": 255.98,
+   "text": "SOME GEOLOGISTS HAVE PROPOSED AN EARTHQUAKE",
    "cps": 30,
    "ding": true
   },
   "t38": {
    "kind": "type",
-   "t": 203.58,
-   "text": "CITIES THAT IMPORTED THEIR FOOD START",
+   "t": 262.98,
+   "text": "EVERY CITY HIT BY DROUGHT WAS",
    "cps": 30,
    "ding": true
   },
   "t39": {
    "kind": "type",
-   "t": 205.83,
-   "text": "HITTITE EMPIRE WE NOW KNOW FROM",
+   "t": 269.98,
+   "text": "WHOLE PUZZLE IN A SENTENCE NO",
    "cps": 30,
    "ding": true
   },
   "t40": {
    "kind": "type",
-   "t": 213.26,
-   "text": "WHICH FLIPS THE WHOLE PICTURE",
+   "t": 276.98,
+   "text": "THERE WAS NO SINGLE CAUSE OF",
    "cps": 30,
    "ding": true
   },
   "t41": {
    "kind": "type",
-   "t": 216.51,
-   "text": "FLEETS OF SEA PEOPLES IN THE",
+   "t": 283.98,
+   "text": "THERE WAS EVERY CAUSE AT THE",
    "cps": 30,
    "ding": true
   },
   "t42": {
    "kind": "type",
-   "t": 226.63,
-   "text": "MAY HAVE BEEN STARVING PEOPLE",
+   "t": 290.98,
+   "text": "DROUGHT FAMINE EARTHQUAKE INVASION REFUGEES AND",
    "cps": 30,
    "ding": true
   },
   "t43": {
    "kind": "type",
-   "t": 228.79,
-   "text": "WHOLE COMMUNITIES TAKING TO THE SEA",
+   "t": 299.24,
+   "text": "BRONZE AGE WORLD DID NOT COLLAPSE",
    "cps": 30,
    "ding": true
   },
   "t44": {
    "kind": "type",
-   "t": 233.28,
-   "text": "THERE IS ONE MORE CLUE AND",
+   "t": 306.24,
+   "text": "EVERY KINGDOM DEPENDED ON ALL THE",
    "cps": 30,
    "ding": true
   },
   "t45": {
    "kind": "type",
-   "t": 237.3,
-   "text": "MANY OF THE DESTROYED CITIES SHOW",
+   "t": 313.24,
+   "text": "ALSO THEIR SINGLE POINT OF FAILURE",
    "cps": 30,
    "ding": true
   },
   "t46": {
    "kind": "type",
-   "t": 245.84,
-   "text": "SOME GEOLOGISTS HAVE PROPOSED AN EARTHQUAKE",
+   "t": 320.24,
+   "text": "UNRAVELLED THE ENTIRE THING THE WAY",
    "cps": 30,
    "ding": true
   },
   "t47": {
    "kind": "type",
-   "t": 258.29,
-   "text": "EVERY DOOMED CITY SHOWS EARTHQUAKE DAMAGE",
+   "t": 327.24,
+   "text": "GREECE LOST ITS ALPHABET FOR FOUR",
    "cps": 30,
    "ding": true
   },
   "t48": {
    "kind": "type",
-   "t": 260.93,
-   "text": "EVERY CITY HIT BY DROUGHT WAS",
+   "t": 334.24,
+   "text": "EMPIRES THAT HAD STOOD FOR CENTURIES",
    "cps": 30,
    "ding": true
   },
   "t49": {
    "kind": "type",
-   "t": 263.56,
-   "text": "WHOLE PUZZLE IN A SENTENCE NO",
+   "t": 341.24,
+   "text": "WHY THIS IS NOT JUST A",
    "cps": 30,
    "ding": true
   },
   "t50": {
    "kind": "type",
-   "t": 269.75,
-   "text": "WHICH BRINGS US TO THE ANSWER",
-   "cps": 30,
-   "ding": true
-  },
-  "t51": {
-   "kind": "type",
-   "t": 277.79,
-   "text": "THERE WAS NO SINGLE CAUSE OF",
-   "cps": 30,
-   "ding": true
-  },
-  "t52": {
-   "kind": "type",
-   "t": 280.83,
-   "text": "THERE WAS EVERY CAUSE AT THE",
-   "cps": 30,
-   "ding": true
-  },
-  "t53": {
-   "kind": "type",
-   "t": 282.15,
-   "text": "DROUGHT FAMINE EARTHQUAKE INVASION REFUGEES AND",
-   "cps": 30,
-   "ding": true
-  },
-  "t54": {
-   "kind": "type",
-   "t": 292.12,
-   "text": "HISTORIAN ERIC CLINE CALLS IT A",
-   "cps": 30,
-   "ding": true
-  },
-  "t55": {
-   "kind": "type",
-   "t": 297.54,
-   "text": "BRONZE AGE WORLD DID NOT COLLAPSE",
-   "cps": 30,
-   "ding": true
-  },
-  "t56": {
-   "kind": "type",
-   "t": 301.48,
-   "text": "COLLAPSED BECAUSE IT WAS CONNECTED",
-   "cps": 30,
-   "ding": true
-  },
-  "t57": {
-   "kind": "type",
-   "t": 304.26,
-   "text": "EVERY KINGDOM DEPENDED ON ALL THE",
-   "cps": 30,
-   "ding": true
-  },
-  "t58": {
-   "kind": "type",
-   "t": 310.17,
-   "text": "CONNECTION WAS THEIR STRENGTH",
-   "cps": 30,
-   "ding": true
-  },
-  "t59": {
-   "kind": "type",
-   "t": 312.32,
-   "text": "ALSO THEIR SINGLE POINT OF FAILURE",
-   "cps": 30,
-   "ding": true
-  },
-  "t60": {
-   "kind": "type",
-   "t": 315.14,
-   "text": "WHEN THE SYSTEM CAME APART IT",
-   "cps": 30,
-   "ding": true
-  },
-  "t61": {
-   "kind": "type",
-   "t": 319.47,
-   "text": "UNRAVELLED THE ENTIRE THING THE WAY",
-   "cps": 30,
-   "ding": true
-  },
-  "t62": {
-   "kind": "type",
-   "t": 323.67,
-   "text": "GREECE LOST ITS ALPHABET FOR FOUR",
-   "cps": 30,
-   "ding": true
-  },
-  "t63": {
-   "kind": "type",
-   "t": 327.27,
-   "text": "EMPIRES THAT HAD STOOD FOR CENTURIES",
-   "cps": 30,
-   "ding": true
-  },
-  "t64": {
-   "kind": "type",
-   "t": 335.45,
-   "text": "WHY THIS IS NOT JUST A",
-   "cps": 30,
-   "ding": true
-  },
-  "t65": {
-   "kind": "type",
-   "t": 340.54,
+   "t": 348.24,
    "text": "STORY ABOUT WHAT HAPPENS TO A",
    "cps": 30,
    "ding": true
