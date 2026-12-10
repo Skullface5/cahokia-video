@@ -124,8 +124,8 @@ export const ChapterView: React.FC<{ ch: Chap }> = ({ ch }) => (
         {(ch.tapes ?? []).map((tp, i) => {
           const red = tp.color === "red";
           const style: React.CSSProperties = red
-            ? { left: tp.x, top: tp.y, background: T.color.red, color: "#f6eee0" }
-            : { left: tp.x, top: tp.y };
+            ? { left: tp.x, top: tp.y, background: T.color.red, color: "#f6eee0", transform: "translateX(-50%)" }
+            : { left: tp.x, top: tp.y, transform: "translateX(-50%)" };
           return <TypeLabel key={"tp" + i} text={tp.text} t={tp.t} cps={30} size={tp.size} style={style} />;
         })}
         {ch.map ? <MapView m={ch.map} /> : null}
