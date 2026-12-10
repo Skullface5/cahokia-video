@@ -169,11 +169,25 @@
      ],
      "labels": [
       {
-       "text": "THE CITY ON THE MISSISSIPPI",
+       "text": "C. 1100 AD",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "CAHOKIA",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "A city bigger than London",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     },
@@ -189,11 +203,25 @@
      ],
      "labels": [
       {
-       "text": "ON THE MISSISSIPPI",
+       "text": "FLOODPLAIN",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "THE MISSISSIPPI",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "Across from modern St. Louis",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     },
@@ -209,11 +237,25 @@
      ],
      "labels": [
       {
-       "text": "80 MOUNDS STILL STAND",
+       "text": "ILLINOIS",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "80 MOUNDS",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "Still standing beside the interstate",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     }
@@ -221,7 +263,7 @@
    "stamps": [],
    "tapes": [
     {
-     "text": "BIGGER THAN LONDON",
+     "text": "ON THE MISSISSIPPI",
      "t": 1.2,
      "x": 446,
      "y": 1640,
@@ -237,7 +279,15 @@
      "color": "red"
     },
     {
-     "text": "THEY THINK THEY'RE JUST HILLS",
+     "text": "NOBODY KNOWS WHY",
+     "t": 9.92,
+     "x": 2075,
+     "y": 1370,
+     "size": 58,
+     "color": null
+    },
+    {
+     "text": "DRIVERS THINK",
      "t": 25.92,
      "x": 7062,
      "y": 1070,
@@ -245,12 +295,28 @@
      "color": null
     },
     {
-     "text": "THE FIRST TRUE CITY IN NORTH AMERICA",
+     "text": "THEY'RE JUST HILLS",
+     "t": 26.42,
+     "x": 7062,
+     "y": 1220,
+     "size": 58,
+     "color": "red"
+    },
+    {
+     "text": "THE FIRST TRUE CITY",
      "t": 33.55,
      "x": 8550,
      "y": 1220,
      "size": 58,
      "color": "red"
+    },
+    {
+     "text": "IN NORTH AMERICA",
+     "t": 34.05,
+     "x": 8550,
+     "y": 1370,
+     "size": 58,
+     "color": null
     },
     {
      "text": "OVER THE NEXT FEW MINUTES",
@@ -469,11 +535,25 @@
      ],
      "labels": [
       {
-       "text": "MONK'S MOUND  /  100 FT",
+       "text": "THE CENTRE",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "MONK'S MOUND",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "100 feet tall / 14 acres at the base",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     },
@@ -489,11 +569,25 @@
      ],
      "labels": [
       {
-       "text": "PLANNERS AND ENGINEERS",
+       "text": "A WORKFORCE",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "PLANNERS",
        "dt": 0.5,
        "dx": 0,
        "dy": 521,
        "size": 40
+      },
+      {
+       "text": "Engineers, surveyors, thousands of workers",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 569,
+       "size": 26
       }
      ]
     }
@@ -501,12 +595,20 @@
    "stamps": [],
    "tapes": [
     {
-     "text": "BIGGER THAN LONDON, PARIS",
+     "text": "BIGGER THAN LONDON",
      "t": 13.01,
      "x": 2075,
      "y": 1220,
      "size": 58,
      "color": "red"
+    },
+    {
+     "text": "BIGGER THAN PARIS",
+     "t": 13.51,
+     "x": 2075,
+     "y": 1370,
+     "size": 58,
+     "color": null
     },
     {
      "text": "ONE OF THE LARGEST CITIES ON",
@@ -517,10 +619,18 @@
      "color": null
     },
     {
-     "text": "14 ACRES AT THE BASE",
+     "text": "LARGEST EARTHEN STRUCTURE",
      "t": 32.2,
      "x": 6800,
      "y": 1070,
+     "size": 58,
+     "color": null
+    },
+    {
+     "text": "IN NORTH AMERICA",
+     "t": 32.7,
+     "x": 6800,
+     "y": 1220,
      "size": 58,
      "color": "red"
     },
@@ -541,10 +651,18 @@
      "color": null
     },
     {
-     "text": "HALF A MILLION M3 BY HAND",
+     "text": "HALF A MILLION M3",
      "t": 59.58,
      "x": 13012,
      "y": 1070,
+     "size": 58,
+     "color": "red"
+    },
+    {
+     "text": "BY HAND",
+     "t": 60.08,
+     "x": 13012,
+     "y": 1220,
      "size": 58,
      "color": null
     },
@@ -780,11 +898,25 @@
      ],
      "labels": [
       {
-       "text": "A CAPITAL, NOT A CAMP",
+       "text": "NOT A VILLAGE",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "A CAPITAL",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "A ruler, priests, artisans, farmers",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     },
@@ -800,11 +932,25 @@
      ],
      "labels": [
       {
-       "text": "COPPER  /  MICA  /  SHARK TEETH",
+       "text": "CONTINENT-WIDE",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "TRADE",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "Copper / mica / shark teeth",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     },
@@ -820,11 +966,25 @@
      ],
      "labels": [
       {
-       "text": "WOODHENGE  /  A CALENDAR",
+       "text": "A CALENDAR",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "WOODHENGE",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "A ring of posts tracking the sun",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     }
@@ -856,7 +1016,7 @@
      "color": null
     },
     {
-     "text": "GOODS TRAVELLING 1,000 MILES",
+     "text": "GOODS FROM 1,000 MILES",
      "t": 33.26,
      "x": 8288,
      "y": 1220,
@@ -872,12 +1032,20 @@
      "color": null
     },
     {
-     "text": "SUN. SOLSTICES. EQUINOXES.",
+     "text": "SOLSTICES",
      "t": 48.39,
      "x": 13012,
      "y": 1070,
      "size": 58,
      "color": null
+    },
+    {
+     "text": "AND EQUINOXES",
+     "t": 48.89,
+     "x": 13012,
+     "y": 1220,
+     "size": 58,
+     "color": "red"
     },
     {
      "text": "POWER COULD BE TAKEN",
@@ -1042,11 +1210,25 @@
      ],
      "labels": [
       {
+       "text": "1968",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
        "text": "MOUND 72",
        "dt": 0.5,
        "dx": 0,
        "dy": 689,
        "size": 40
+      },
+      {
+       "text": "A burial that rewrote the story",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 737,
+       "size": 26
       }
      ]
     },
@@ -1062,11 +1244,25 @@
      ],
      "labels": [
       {
-       "text": "THEY WERE AN OFFERING",
+       "text": "NOT MOURNERS",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "AN OFFERING",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "Clearest sacrifice found north of Mexico",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     },
@@ -1082,11 +1278,25 @@
      ],
      "labels": [
       {
-       "text": "RICH. POWERFUL. RUTHLESS.",
+       "text": "RICH / POWERFUL",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "RUTHLESS",
        "dt": 0.5,
        "dx": 0,
        "dy": 521,
        "size": 40
+      },
+      {
+       "text": "A city that could command men to die",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 569,
+       "size": 26
       }
      ]
     }
@@ -1111,12 +1321,28 @@
      "color": "red"
     },
     {
-     "text": "50 BURIED TO ACCOMPANY HIM",
+     "text": "FROM THE GULF COAST",
+     "t": 15.34,
+     "x": 2075,
+     "y": 1370,
+     "size": 58,
+     "color": null
+    },
+    {
+     "text": "50 KILLED",
      "t": 24.19,
      "x": 3562,
      "y": 1070,
      "size": 58,
      "color": "red"
+    },
+    {
+     "text": "TO ACCOMPANY HIM",
+     "t": 24.69,
+     "x": 3562,
+     "y": 1220,
+     "size": 58,
+     "color": null
     },
     {
      "text": "HUMAN SACRIFICE",
@@ -1317,11 +1543,25 @@
      ],
      "labels": [
       {
-       "text": "THE END OF CAHOKIA",
+       "text": "COLLAPSE",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "THE END",
        "dt": 0.5,
        "dx": 0,
        "dy": 521,
        "size": 40
+      },
+      {
+       "text": "The city empties within two centuries",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 569,
+       "size": 26
       }
      ]
     }
@@ -1343,6 +1583,14 @@
      "y": 1220,
      "size": 58,
      "color": null
+    },
+    {
+     "text": "THE RIVER FLOODED",
+     "t": 17.58,
+     "x": 5312,
+     "y": 1370,
+     "size": 58,
+     "color": "red"
     },
     {
      "text": "WHEN A CITY DIES",
@@ -1367,6 +1615,14 @@
      "y": 1220,
      "size": 58,
      "color": "red"
+    },
+    {
+     "text": "NO LAST STAND",
+     "t": 49.82,
+     "x": 11525,
+     "y": 1370,
+     "size": 58,
+     "color": null
     },
     {
      "text": "OR WHAT THEY WERE FLEEING",
@@ -1598,11 +1854,25 @@
      ],
      "labels": [
       {
-       "text": "ITS REAL NAME IS LOST",
+       "text": "THE IRONY",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
+       "text": "ITS NAME IS LOST",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "Named after a later tribe, not its builders",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     },
@@ -1618,11 +1888,25 @@
      ],
      "labels": [
       {
+       "text": "A CIVILISATION LOST",
+       "dt": 0.2,
+       "dx": 0,
+       "dy": -58,
+       "size": 26
+      },
+      {
        "text": "800 YEARS OF GUESSING",
        "dt": 0.5,
        "dx": 0,
        "dy": 714,
        "size": 40
+      },
+      {
+       "text": "As large as London, then gone",
+       "dt": 0.95,
+       "dx": 0,
+       "dy": 762,
+       "size": 26
       }
      ]
     }
@@ -1630,20 +1914,36 @@
    "stamps": [],
    "tapes": [
     {
-     "text": "THE HONEST ANSWER: NOBODY KNOWS",
+     "text": "THE HONEST ANSWER",
      "t": 0.4,
      "x": 325,
      "y": 1070,
      "size": 58,
+     "color": null
+    },
+    {
+     "text": "NOBODY KNOWS",
+     "t": 0.9,
+     "x": 325,
+     "y": 1220,
+     "size": 58,
      "color": "red"
     },
     {
-     "text": "DROUGHT. COLLAPSE. UPHEAVAL.",
+     "text": "DROUGHT. COLLAPSE.",
      "t": 6.95,
      "x": 1812,
      "y": 1220,
      "size": 58,
      "color": null
+    },
+    {
+     "text": "UPHEAVAL.",
+     "t": 7.45,
+     "x": 1812,
+     "y": 1370,
+     "size": 58,
+     "color": "red"
     },
     {
      "text": "POLITICAL UPHEAVAL AND VIOLENCE",
@@ -1654,7 +1954,7 @@
      "color": null
     },
     {
-     "text": "NAMED AFTER A LATER TRIBE",
+     "text": "NAMED 500 YEARS LATER",
      "t": 28.65,
      "x": 6538,
      "y": 1070,
@@ -1678,10 +1978,18 @@
      "color": null
     },
     {
-     "text": "NOT ALIENS. NOT MAGIC.",
+     "text": "NOT ALIENS.",
      "t": 49.11,
      "x": 11000,
      "y": 1220,
+     "size": 58,
+     "color": null
+    },
+    {
+     "text": "NOT MAGIC.",
+     "t": 49.61,
+     "x": 11000,
+     "y": 1370,
      "size": 58,
      "color": "red"
     },
