@@ -74,7 +74,7 @@ const PrintView: React.FC<{ p: Prn }> = ({ p }) => (
       const style: React.CSSProperties = red
         ? { left: lb.dx, top: lb.dy, background: T.color.red, color: "#f6eee0" }
         : { left: lb.dx, top: lb.dy };
-      return <TypeLabel key={i} text={lb.text} t={p.t + lb.dt} cps={16} size={lb.size} style={style} />;
+      return <TypeLabel key={i} text={lb.text} t={p.t + lb.dt} cps={30} size={lb.size} style={style} />;
     })}
   </WPrint>
 );
@@ -126,7 +126,7 @@ export const ChapterView: React.FC<{ ch: Chap }> = ({ ch }) => (
           const style: React.CSSProperties = red
             ? { left: tp.x, top: tp.y, background: T.color.red, color: "#f6eee0" }
             : { left: tp.x, top: tp.y };
-          return <TypeLabel key={"tp" + i} text={tp.text} t={tp.t} cps={15} size={tp.size} style={style} />;
+          return <TypeLabel key={"tp" + i} text={tp.text} t={tp.t} cps={30} size={tp.size} style={style} />;
         })}
         {ch.map ? <MapView m={ch.map} /> : null}
         {ch.prints ? ch.prints.map((p, i) => <PrintView key={i} p={p} />) : null}

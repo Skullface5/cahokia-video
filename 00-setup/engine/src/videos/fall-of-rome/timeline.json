@@ -1,0 +1,614 @@
+{
+ "fps": 30,
+ "duration": 341.84,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 2.47,
+   "text": "FOUR HUNDRED AND SEVENTY SIX AD",
+   "cps": 30,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 9.47,
+   "text": "LAST ROMAN EMPEROR IN THE WEST",
+   "cps": 30,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 16.47,
+   "text": "DATE EVERY SCHOOLBOOK CIRCLES THE FALL",
+   "cps": 30,
+   "ding": true
+  },
+  "t4": {
+   "kind": "type",
+   "t": 23.47,
+   "text": "END OF THE ANCIENT WORLD AND",
+   "cps": 30,
+   "ding": true
+  },
+  "t5": {
+   "kind": "type",
+   "t": 30.47,
+   "text": "THERE IS ONLY ONE PROBLEM WITH",
+   "cps": 30,
+   "ding": true
+  },
+  "t6": {
+   "kind": "type",
+   "t": 37.47,
+   "text": "ALMOST NOBODY LIVING INSIDE THE EMPIRE",
+   "cps": 30,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 44.47,
+   "text": "FOUR SEVENTY SIX THE WESTERN ROMAN",
+   "cps": 30,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 49.61,
+   "text": "EMPERORS CAME AND WENT PUT ON",
+   "cps": 30,
+   "ding": true
+  },
+  "t9": {
+   "kind": "type",
+   "t": 56.61,
+   "text": "EMPERORS CAME AND WENT PUT ON",
+   "cps": 30,
+   "ding": true
+  },
+  "t10": {
+   "kind": "type",
+   "t": 63.61,
+   "text": "REAL POWER DID NOT SIT WITH",
+   "cps": 30,
+   "ding": true
+  },
+  "t11": {
+   "kind": "type",
+   "t": 70.61,
+   "text": "WHEN ODOACER TOOK OVER HE DID",
+   "cps": 30,
+   "ding": true
+  },
+  "t12": {
+   "kind": "type",
+   "t": 77.61,
+   "text": "TOOK THE IMPERIAL REGALIA THE CROWN",
+   "cps": 30,
+   "ding": true
+  },
+  "t13": {
+   "kind": "type",
+   "t": 84.61,
+   "text": "TOOK THE IMPERIAL REGALIA THE CROWN",
+   "cps": 30,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 91.61,
+   "text": "WHAT FOUR SEVENTY SIX REALLY",
+   "cps": 30,
+   "ding": true
+  },
+  "t15": {
+   "kind": "type",
+   "t": 98.61,
+   "text": "COLLAPSE HAD ALREADY HAPPENED THAT WAS",
+   "cps": 30,
+   "ding": true
+  },
+  "t16": {
+   "kind": "type",
+   "t": 105.61,
+   "text": "REAL COLLAPSE HAD BEEN GRINDING ON",
+   "cps": 30,
+   "ding": true
+  },
+  "t17": {
+   "kind": "type",
+   "t": 108.71,
+   "text": "THIRD CENTURY THE EMPIRE VERY NEARLY",
+   "cps": 30,
+   "ding": true
+  },
+  "t18": {
+   "kind": "type",
+   "t": 115.71,
+   "text": "THIRD CENTURY THE EMPIRE VERY NEARLY",
+   "cps": 30,
+   "ding": true
+  },
+  "t19": {
+   "kind": "type",
+   "t": 122.71,
+   "text": "CIVIL WAR STOPPED BEING A CRISIS",
+   "cps": 30,
+   "ding": true
+  },
+  "t20": {
+   "kind": "type",
+   "t": 129.71,
+   "text": "MEANWHILE THE ECONOMY QUIETLY ROTTED FROM",
+   "cps": 30,
+   "ding": true
+  },
+  "t21": {
+   "kind": "type",
+   "t": 136.71,
+   "text": "ROME'S SILVER COIN WAS DEBASED SO",
+   "cps": 30,
+   "ding": true
+  },
+  "t22": {
+   "kind": "type",
+   "t": 143.71,
+   "text": "PRICES SPIRALLED",
+   "cps": 30,
+   "ding": true
+  },
+  "t23": {
+   "kind": "type",
+   "t": 150.71,
+   "text": "THEN CAME THE BLOW EVERYONE REMEMBERS",
+   "cps": 30,
+   "ding": true
+  },
+  "t24": {
+   "kind": "type",
+   "t": 157.71,
+   "text": "FOUR HUNDRED AND TEN THE GOTHS",
+   "cps": 30,
+   "ding": true
+  },
+  "t25": {
+   "kind": "type",
+   "t": 164.71,
+   "text": "FIRST TIME IN ALMOST EIGHT HUNDRED",
+   "cps": 30,
+   "ding": true
+  },
+  "t26": {
+   "kind": "type",
+   "t": 171.69,
+   "text": "POINT THE WRITING HAD BEEN ON",
+   "cps": 30,
+   "ding": true
+  },
+  "t27": {
+   "kind": "type",
+   "t": 174.69,
+   "text": "HERE IS ANOTHER THING THE 'BARBARIAN",
+   "cps": 30,
+   "ding": true
+  },
+  "t28": {
+   "kind": "type",
+   "t": 181.69,
+   "text": "MOST OF THE PEOPLE WE CALL",
+   "cps": 30,
+   "ding": true
+  },
+  "t29": {
+   "kind": "type",
+   "t": 188.69,
+   "text": "MANY WERE ON THE MOVE BECAUSE",
+   "cps": 30,
+   "ding": true
+  },
+  "t30": {
+   "kind": "type",
+   "t": 195.69,
+   "text": "MANY WERE ON THE MOVE BECAUSE",
+   "cps": 30,
+   "ding": true
+  },
+  "t31": {
+   "kind": "type",
+   "t": 202.69,
+   "text": "OTHERS JOINED THE ROMAN ARMY ROSE",
+   "cps": 30,
+   "ding": true
+  },
+  "t32": {
+   "kind": "type",
+   "t": 209.69,
+   "text": "WESTERN EMPIRE WAS NOT SIMPLY CONQUERED",
+   "cps": 30,
+   "ding": true
+  },
+  "t33": {
+   "kind": "type",
+   "t": 216.69,
+   "text": "HOLLOWED OUT FROM WITHIN BY PEOPLE",
+   "cps": 30,
+   "ding": true
+  },
+  "t34": {
+   "kind": "type",
+   "t": 223.69,
+   "text": "ROME WAS DESTROYED TO A LARGE",
+   "cps": 30,
+   "ding": true
+  },
+  "t35": {
+   "kind": "type",
+   "t": 230.69,
+   "text": "ROME WAS DESTROYED TO A LARGE",
+   "cps": 30,
+   "ding": true
+  },
+  "t36": {
+   "kind": "type",
+   "t": 237.71,
+   "text": "WESTERN EMPIRE DID NOT VANISH IN",
+   "cps": 30,
+   "ding": true
+  },
+  "t37": {
+   "kind": "type",
+   "t": 244.71,
+   "text": "DISSOLVED LIKE SUGAR IN WATER SLOWLY",
+   "cps": 30,
+   "ding": true
+  },
+  "t38": {
+   "kind": "type",
+   "t": 251.71,
+   "text": "DEEPEST PARTS OF IT OUTLIVED THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t39": {
+   "kind": "type",
+   "t": 258.71,
+   "text": "ROMAN LAW BECAME THE FOUNDATION OF",
+   "cps": 30,
+   "ding": true
+  },
+  "t40": {
+   "kind": "type",
+   "t": 265.71,
+   "text": "LATIN DID NOT DIE IT TURNED",
+   "cps": 30,
+   "ding": true
+  },
+  "t41": {
+   "kind": "type",
+   "t": 272.71,
+   "text": "CHRISTIAN CHURCH WHICH ROME HAD OFFICIALLY",
+   "cps": 30,
+   "ding": true
+  },
+  "t42": {
+   "kind": "type",
+   "t": 279.71,
+   "text": "SCATTERED INTO NEARLY EVERYTHING THAT CAME",
+   "cps": 30,
+   "ding": true
+  },
+  "t43": {
+   "kind": "type",
+   "t": 287.9,
+   "text": "HERE IS THE TWIST ALMOST EVERYONE",
+   "cps": 30,
+   "ding": true
+  },
+  "t44": {
+   "kind": "type",
+   "t": 294.9,
+   "text": "OTHER HALF THE EASTERN ROMAN EMPIRE",
+   "cps": 30,
+   "ding": true
+  },
+  "t45": {
+   "kind": "type",
+   "t": 301.9,
+   "text": "OUTLASTED THE WESTERN EMPIRE BY NEARLY",
+   "cps": 30,
+   "ding": true
+  },
+  "t46": {
+   "kind": "type",
+   "t": 308.9,
+   "text": "THROUGH THE ENTIRE MIDDLE AGES THERE",
+   "cps": 30,
+   "ding": true
+  },
+  "t47": {
+   "kind": "type",
+   "t": 315.9,
+   "text": "KEPT GOING ALL THE WAY TO",
+   "cps": 30,
+   "ding": true
+  },
+  "t48": {
+   "kind": "type",
+   "t": 322.9,
+   "text": "HONEST ANSWER NEXT TIME SOMEONE TELLS",
+   "cps": 30,
+   "ding": true
+  },
+  "t49": {
+   "kind": "type",
+   "t": 329.9,
+   "text": "SPLIT IT FADED IT TRANSFORMED AND",
+   "cps": 30,
+   "ding": true
+  },
+  "t50": {
+   "kind": "type",
+   "t": 336.9,
+   "text": "'THE FALL OF ROME' IS A",
+   "cps": 30,
+   "ding": true
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 1.52,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 8.52,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 15.52,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 22.52,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 29.52,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 36.52,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 43.52,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 48.66,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 55.66,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 62.66,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 69.66,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 76.66,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 83.66,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 90.66,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 97.66,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 104.66,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 107.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 114.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 121.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 128.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 135.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 142.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 149.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 156.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 163.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 170.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 173.74,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 180.74,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 187.74,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 194.74,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 201.74,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 208.74,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 215.74,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 222.74,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 229.74,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 236.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 243.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 250.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 257.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 264.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 271.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 278.76,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 286.95,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 293.95,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 300.95,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 307.95,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 314.95,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 321.95,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 328.95,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 335.95,
+   "name": "paper",
+   "gain": -17
+  }
+ ]
+}

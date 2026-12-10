@@ -1,10 +1,17 @@
 name: render
 on:
   workflow_dispatch:
+    inputs:
+      comp:
+        description: "Remotion composition id"
+        required: true
+      slug:
+        description: "episode slug (public dir + mix.mp3)"
+        required: true
 jobs:
   chunk:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     strategy:
       fail-fast: false
       matrix:
@@ -17,24 +24,23 @@ jobs:
       - name: install deps
         working-directory: 00-setup/engine
         run: npm ci --no-audit --no-fund
-      - name: install arabic font (fontconfig)
+      - name: install fonts
         run: |
           mkdir -p ~/.fonts
           cp 00-setup/engine/public/fonts/*.ttf ~/.fonts/ || true
           fc-cache -f
-          fc-list | grep -i scheherazade | head -3
       - name: render chunk ${{ matrix.chunk }}
         working-directory: 00-setup/engine
         run: |
           set -e
-          N=11273
+          N=$(node -e "console.log(Math.ceil(require('./src/videos/${{ inputs.slug }}/chapters.json').duration*30))")
           C=${{ matrix.chunk }}
           S=$(( C * N / 19 ))
           E=$(( (C + 1) * N / 19 - 1 ))
           if [ $C -eq 18 ]; then E=$(( N - 1 )); fi
-          echo "chunk $C frames $S..$E"
+          echo "chunk $C comp ${{ inputs.comp }} frames $S..$E of $N"
           mkdir -p out
-          npx remotion render Cahokia out/chunk-$C.mp4 --frames=$S-$E --muted --log=error
+          npx remotion render ${{ inputs.comp }} out/chunk-$C.mp4 --frames=$S-$E --muted --log=error
           ls -la out
       - uses: actions/upload-artifact@v4
         with:

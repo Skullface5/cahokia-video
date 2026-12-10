@@ -1,0 +1,578 @@
+{
+ "fps": 30,
+ "duration": 325.04,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 2.4,
+   "text": "GREAT PYRAMID OF GIZA CONTAINS ABOUT",
+   "cps": 30,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 9.4,
+   "text": "AVERAGE ONE WEIGHS AROUND TWO AND",
+   "cps": 30,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 16.4,
+   "text": "WHEN IT WAS FINISHED IT STOOD",
+   "cps": 30,
+   "ding": true
+  },
+  "t4": {
+   "kind": "type",
+   "t": 23.4,
+   "text": "STAYED THE TALLEST STRUCTURE ON EARTH",
+   "cps": 30,
+   "ding": true
+  },
+  "t5": {
+   "kind": "type",
+   "t": 30.4,
+   "text": "NOTHING ELSE HUMANS BUILT WOULD MATCH",
+   "cps": 30,
+   "ding": true
+  },
+  "t6": {
+   "kind": "type",
+   "t": 37.4,
+   "text": "QUESTION EVERYONE ASKS IS OBVIOUS HOW",
+   "cps": 30,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 44.4,
+   "text": "WHO EXACTLY WAS MADE TO DO",
+   "cps": 30,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 53.0,
+   "text": "DO THE MATHS AND IT STOPS",
+   "cps": 30,
+   "ding": true
+  },
+  "t9": {
+   "kind": "type",
+   "t": 60.0,
+   "text": "OVER ROUGHLY TWENTY YEARS PLACING TWO",
+   "cps": 30,
+   "ding": true
+  },
+  "t10": {
+   "kind": "type",
+   "t": 67.0,
+   "text": "ALIEN TECHNOLOGY",
+   "cps": 30,
+   "ding": true
+  },
+  "t11": {
+   "kind": "type",
+   "t": 74.0,
+   "text": "BLOCKS WERE DRAGGED ON WOODEN SLEDGES",
+   "cps": 30,
+   "ding": true
+  },
+  "t12": {
+   "kind": "type",
+   "t": 81.0,
+   "text": "HERE IS A DETAIL THE ANCIENT",
+   "cps": 30,
+   "ding": true
+  },
+  "t13": {
+   "kind": "type",
+   "t": 88.0,
+   "text": "WALL PAINTINGS EVEN SHOW WORKERS POURING",
+   "cps": 30,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 95.0,
+   "text": "SOLVING AN ENGINEERING PROBLEM IN REAL",
+   "cps": 30,
+   "ding": true
+  },
+  "t15": {
+   "kind": "type",
+   "t": 102.0,
+   "text": "HOW THE BLOCKS GOT UP THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t16": {
+   "kind": "type",
+   "t": 109.0,
+   "text": "IMPORTANT QUESTION WAS NEVER THE STONE",
+   "cps": 30,
+   "ding": true
+  },
+  "t17": {
+   "kind": "type",
+   "t": 113.79,
+   "text": "PEOPLE",
+   "cps": 30,
+   "ding": true
+  },
+  "t18": {
+   "kind": "type",
+   "t": 120.79,
+   "text": "MOST OF THE LAST HUNDRED YEARS",
+   "cps": 30,
+   "ding": true
+  },
+  "t19": {
+   "kind": "type",
+   "t": 127.79,
+   "text": "CAN PROVE IT BECAUSE WE FOUND",
+   "cps": 30,
+   "ding": true
+  },
+  "t20": {
+   "kind": "type",
+   "t": 134.79,
+   "text": "JUST SOUTH OF THE PYRAMIDS ARCHAEOLOGISTS",
+   "cps": 30,
+   "ding": true
+  },
+  "t21": {
+   "kind": "type",
+   "t": 141.79,
+   "text": "WORKERS WERE EATING BEEF A LUXURY",
+   "cps": 30,
+   "ding": true
+  },
+  "t22": {
+   "kind": "type",
+   "t": 148.79,
+   "text": "WORKERS WERE EATING BEEF A LUXURY",
+   "cps": 30,
+   "ding": true
+  },
+  "t23": {
+   "kind": "type",
+   "t": 155.79,
+   "text": "THERE IS EVEN EVIDENCE OF MEDICINE",
+   "cps": 30,
+   "ding": true
+  },
+  "t24": {
+   "kind": "type",
+   "t": 163.66,
+   "text": "MANY WERE BURIED IN THEIR OWN",
+   "cps": 30,
+   "ding": true
+  },
+  "t25": {
+   "kind": "type",
+   "t": 170.66,
+   "text": "SLAVE STORY WAS HOLLYWOOD",
+   "cps": 30,
+   "ding": true
+  },
+  "t26": {
+   "kind": "type",
+   "t": 177.66,
+   "text": "TWENTY THIRTEEN AT A SITE CALLED",
+   "cps": 30,
+   "ding": true
+  },
+  "t27": {
+   "kind": "type",
+   "t": 184.66,
+   "text": "BELONGED TO A MAN NAMED MERER",
+   "cps": 30,
+   "ding": true
+  },
+  "t28": {
+   "kind": "type",
+   "t": 191.66,
+   "text": "MERER'S DIARY RECORDS HIS CREW FERRYING",
+   "cps": 30,
+   "ding": true
+  },
+  "t29": {
+   "kind": "type",
+   "t": 198.66,
+   "text": "LISTS THE DAYS THE WORK THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t30": {
+   "kind": "type",
+   "t": 205.66,
+   "text": "EVEN NOTES A DAY WHEN HIS",
+   "cps": 30,
+   "ding": true
+  },
+  "t31": {
+   "kind": "type",
+   "t": 211.94,
+   "text": "TIMESHEET",
+   "cps": 30,
+   "ding": true
+  },
+  "t32": {
+   "kind": "type",
+   "t": 218.94,
+   "text": "OLDEST WRITING EVER FOUND IN EGYPT",
+   "cps": 30,
+   "ding": true
+  },
+  "t33": {
+   "kind": "type",
+   "t": 225.94,
+   "text": "MERER'S LOG DOES NOT ANSWER EVERYTHING",
+   "cps": 30,
+   "ding": true
+  },
+  "t34": {
+   "kind": "type",
+   "t": 232.94,
+   "text": "GREAT PYRAMID IS ALIGNED TO TRUE",
+   "cps": 30,
+   "ding": true
+  },
+  "t35": {
+   "kind": "type",
+   "t": 239.94,
+   "text": "INSIDE ABOVE THE MAIN BURIAL CHAMBER",
+   "cps": 30,
+   "ding": true
+  },
+  "t36": {
+   "kind": "type",
+   "t": 246.94,
+   "text": "ABOVE THOSE SEALED AWAY FOR FOUR",
+   "cps": 30,
+   "ding": true
+  },
+  "t37": {
+   "kind": "type",
+   "t": 253.94,
+   "text": "TWENTY SEVENTEEN PHYSICISTS SCANNED THE PYRAMID",
+   "cps": 30,
+   "ding": true
+  },
+  "t38": {
+   "kind": "type",
+   "t": 260.94,
+   "text": "NOBODY KNOWS WHAT",
+   "cps": 30,
+   "ding": true
+  },
+  "t39": {
+   "kind": "type",
+   "t": 267.94,
+   "text": "WORKERS WERE REAL AND THE PAPERWORK",
+   "cps": 30,
+   "ding": true
+  },
+  "t40": {
+   "kind": "type",
+   "t": 272.74,
+   "text": "ALWAYS WILL",
+   "cps": 30,
+   "ding": true
+  },
+  "t41": {
+   "kind": "type",
+   "t": 279.74,
+   "text": "HERE IS WHAT THE GREAT PYRAMID",
+   "cps": 30,
+   "ding": true
+  },
+  "t42": {
+   "kind": "type",
+   "t": 286.74,
+   "text": "ALIENS VISITED AND NOT THAT SLAVES",
+   "cps": 30,
+   "ding": true
+  },
+  "t43": {
+   "kind": "type",
+   "t": 293.74,
+   "text": "ALIENS VISITED AND NOT THAT SLAVES",
+   "cps": 30,
+   "ding": true
+  },
+  "t44": {
+   "kind": "type",
+   "t": 300.74,
+   "text": "MOST OF HISTORY PEOPLE LOOKED AT",
+   "cps": 30,
+   "ding": true
+  },
+  "t45": {
+   "kind": "type",
+   "t": 307.74,
+   "text": "MOST OF HISTORY PEOPLE LOOKED AT",
+   "cps": 30,
+   "ding": true
+  },
+  "t46": {
+   "kind": "type",
+   "t": 314.74,
+   "text": "PYRAMID WAS NEVER REALLY ABOUT THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t47": {
+   "kind": "type",
+   "t": 321.74,
+   "text": "FOUR AND A HALF THOUSAND YEARS",
+   "cps": 30,
+   "ding": true
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 1.45,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 8.45,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 15.45,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 22.45,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 29.45,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 36.45,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 43.45,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 52.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 59.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 66.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 73.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 80.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 87.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 94.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 101.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 108.05,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 112.84,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 119.84,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 126.84,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 133.84,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 140.84,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 147.84,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 154.84,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 162.71,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 169.71,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 176.71,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 183.71,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 190.71,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 197.71,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 204.71,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 210.99,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 217.99,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 224.99,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 231.99,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 238.99,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 245.99,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 252.99,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 259.99,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 266.99,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 271.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 278.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 285.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 292.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 299.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 306.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 313.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 320.79,
+   "name": "paper",
+   "gain": -17
+  }
+ ]
+}

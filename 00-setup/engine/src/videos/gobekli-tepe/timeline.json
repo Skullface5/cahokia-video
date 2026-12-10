@@ -1,0 +1,619 @@
+{
+ "fps": 30,
+ "duration": 350.56,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 2.5,
+   "text": "LONG BEFORE THE PYRAMIDS BEFORE STONEHENGE",
+   "cps": 30,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 9.5,
+   "text": "LONG BEFORE THE PYRAMIDS BEFORE STONEHENGE",
+   "cps": 30,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 16.5,
+   "text": "FEEL THE GAP PUT IT IN",
+   "cps": 30,
+   "ding": true
+  },
+  "t4": {
+   "kind": "type",
+   "t": 23.5,
+   "text": "ROUGHLY SIX THOUSAND YEARS OLDER THAN",
+   "cps": 30,
+   "ding": true
+  },
+  "t5": {
+   "kind": "type",
+   "t": 30.5,
+   "text": "BUILT BY PEOPLE WHO HAD NO",
+   "cps": 30,
+   "ding": true
+  },
+  "t6": {
+   "kind": "type",
+   "t": 37.5,
+   "text": "LAST DETAIL IS THE PROBLEM",
+   "cps": 30,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 44.5,
+   "text": "BECAUSE NEARLY EVERYTHING WE WERE TAUGHT",
+   "cps": 30,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 53.41,
+   "text": "FIRST PERSON TO NOTICE IT WAS",
+   "cps": 30,
+   "ding": true
+  },
+  "t9": {
+   "kind": "type",
+   "t": 60.41,
+   "text": "NINETEEN SIXTY THREE A SURVEY TEAM",
+   "cps": 30,
+   "ding": true
+  },
+  "t10": {
+   "kind": "type",
+   "t": 67.41,
+   "text": "THEN SAT THERE UNTOUCHED AND IGNORED",
+   "cps": 30,
+   "ding": true
+  },
+  "t11": {
+   "kind": "type",
+   "t": 74.41,
+   "text": "NINETEEN NINETY FOUR A GERMAN ARCHAEOLOGIST",
+   "cps": 30,
+   "ding": true
+  },
+  "t12": {
+   "kind": "type",
+   "t": 81.41,
+   "text": "BEGAN DIGGING THE NEXT YEAR AND",
+   "cps": 30,
+   "ding": true
+  },
+  "t13": {
+   "kind": "type",
+   "t": 88.41,
+   "text": "BEGAN DIGGING THE NEXT YEAR AND",
+   "cps": 30,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 95.41,
+   "text": "WHAT HE FOUND WERE CIRCLES OF",
+   "cps": 30,
+   "ding": true
+  },
+  "t15": {
+   "kind": "type",
+   "t": 102.41,
+   "text": "STRUCTURES NOT CENTURIES BUT THOUSANDS OF",
+   "cps": 30,
+   "ding": true
+  },
+  "t16": {
+   "kind": "type",
+   "t": 109.41,
+   "text": "HERE IS WHY G BEKLI TEPE",
+   "cps": 30,
+   "ding": true
+  },
+  "t17": {
+   "kind": "type",
+   "t": 116.41,
+   "text": "OLD STORY OF CIVILISATION GOES LIKE",
+   "cps": 30,
+   "ding": true
+  },
+  "t18": {
+   "kind": "type",
+   "t": 123.41,
+   "text": "FARMING FIRST",
+   "cps": 30,
+   "ding": true
+  },
+  "t19": {
+   "kind": "type",
+   "t": 127.1,
+   "text": "ORDER WE WERE ALL TAUGHT",
+   "cps": 30,
+   "ding": true
+  },
+  "t20": {
+   "kind": "type",
+   "t": 134.1,
+   "text": "PEOPLE WHO HAULED SIXTEEN TONNE PILLARS",
+   "cps": 30,
+   "ding": true
+  },
+  "t21": {
+   "kind": "type",
+   "t": 141.1,
+   "text": "BUILT THE TEMPLE ANYWAY BEFORE THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t22": {
+   "kind": "type",
+   "t": 148.1,
+   "text": "WHICH RAISES A QUESTION THE TEXTBOOKS",
+   "cps": 30,
+   "ding": true
+  },
+  "t23": {
+   "kind": "type",
+   "t": 155.1,
+   "text": "KLAUS SCHMIDT PUT IT BLUNTLY THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t24": {
+   "kind": "type",
+   "t": 162.1,
+   "text": "YET THEY DID",
+   "cps": 30,
+   "ding": true
+  },
+  "t25": {
+   "kind": "type",
+   "t": 169.1,
+   "text": "WHICH MEANS THE ORDER OF HUMAN",
+   "cps": 30,
+   "ding": true
+  },
+  "t26": {
+   "kind": "type",
+   "t": 176.1,
+   "text": "G BEKLI TEPE WAS NOT SIMPLY",
+   "cps": 30,
+   "ding": true
+  },
+  "t27": {
+   "kind": "type",
+   "t": 180.01,
+   "text": "DELIBERATELY BURIED",
+   "cps": 30,
+   "ding": true
+  },
+  "t28": {
+   "kind": "type",
+   "t": 187.01,
+   "text": "AROUND EIGHT THOUSAND BEFORE CHRIST THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t29": {
+   "kind": "type",
+   "t": 194.01,
+   "text": "SITE THAT WAS LOST TO TIME",
+   "cps": 30,
+   "ding": true
+  },
+  "t30": {
+   "kind": "type",
+   "t": 201.01,
+   "text": "SOMEONE TOOK A WORKING TEMPLE PROBABLY",
+   "cps": 30,
+   "ding": true
+  },
+  "t31": {
+   "kind": "type",
+   "t": 208.01,
+   "text": "SITE HAD SERVED ITS PURPOSE AND",
+   "cps": 30,
+   "ding": true
+  },
+  "t32": {
+   "kind": "type",
+   "t": 215.01,
+   "text": "ACT OF BURYING IT WAS ITSELF",
+   "cps": 30,
+   "ding": true
+  },
+  "t33": {
+   "kind": "type",
+   "t": 222.01,
+   "text": "WHY A CULTURE WOULD BURY ITS",
+   "cps": 30,
+   "ding": true
+  },
+  "t34": {
+   "kind": "type",
+   "t": 229.74,
+   "text": "HERE IS THE TRUE SCALE OF",
+   "cps": 30,
+   "ding": true
+  },
+  "t35": {
+   "kind": "type",
+   "t": 243.74,
+   "text": "REST IS STILL UNDER THE EARTH",
+   "cps": 30,
+   "ding": true
+  },
+  "t36": {
+   "kind": "type",
+   "t": 250.74,
+   "text": "GROUND PENETRATING RADAR HAS SHOWN AT",
+   "cps": 30,
+   "ding": true
+  },
+  "t37": {
+   "kind": "type",
+   "t": 257.74,
+   "text": "EVERY ENCLOSURE DUG SO FAR WAS",
+   "cps": 30,
+   "ding": true
+  },
+  "t38": {
+   "kind": "type",
+   "t": 264.74,
+   "text": "FOUND A TEMPLE OLDER THAN AGRICULTURE",
+   "cps": 30,
+   "ding": true
+  },
+  "t39": {
+   "kind": "type",
+   "t": 271.74,
+   "text": "THOUSANDS OF PEOPLE MUST HAVE GATHERED",
+   "cps": 30,
+   "ding": true
+  },
+  "t40": {
+   "kind": "type",
+   "t": 278.74,
+   "text": "WHERE DID THEY LIVE AND HOW",
+   "cps": 30,
+   "ding": true
+  },
+  "t41": {
+   "kind": "type",
+   "t": 284.6,
+   "text": "WHAT DOES G BEKLI TEPE ACTUALLY",
+   "cps": 30,
+   "ding": true
+  },
+  "t42": {
+   "kind": "type",
+   "t": 291.6,
+   "text": "SUGGESTS SOMETHING GENUINELY RADICAL THAT PEOPLE",
+   "cps": 30,
+   "ding": true
+  },
+  "t43": {
+   "kind": "type",
+   "t": 298.6,
+   "text": "BELIEF AND RITUAL DID NOT COME",
+   "cps": 30,
+   "ding": true
+  },
+  "t44": {
+   "kind": "type",
+   "t": 305.6,
+   "text": "URGE TO GATHER AND BUILD SOMETHING",
+   "cps": 30,
+   "ding": true
+  },
+  "t45": {
+   "kind": "type",
+   "t": 312.6,
+   "text": "IF THAT IS TRUE THEN THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t46": {
+   "kind": "type",
+   "t": 319.6,
+   "text": "HUMAN NEED TO BUILD SOMETHING SACRED",
+   "cps": 30,
+   "ding": true
+  },
+  "t47": {
+   "kind": "type",
+   "t": 326.6,
+   "text": "JUST AN OLD BUILDING",
+   "cps": 30,
+   "ding": true
+  },
+  "t48": {
+   "kind": "type",
+   "t": 333.6,
+   "text": "EVIDENCE THAT WE MAY HAVE HAD",
+   "cps": 30,
+   "ding": true
+  },
+  "t49": {
+   "kind": "type",
+   "t": 340.6,
+   "text": "SOMEWHERE UNDER THAT QUIET HILL IN",
+   "cps": 30,
+   "ding": true
+  },
+  "t50": {
+   "kind": "type",
+   "t": 347.6,
+   "text": "BARELY OPENED THE DOOR",
+   "cps": 30,
+   "ding": true
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 1.55,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 8.55,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 15.55,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 22.55,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 29.55,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 36.55,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 43.55,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 52.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 59.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 66.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 73.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 80.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 87.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 94.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 101.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 108.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 115.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 122.46,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 126.15,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 133.15,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 140.15,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 147.15,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 154.15,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 161.15,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 168.15,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 175.15,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 179.06,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 186.06,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 193.06,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 200.06,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 207.06,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 214.06,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 221.06,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 228.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 235.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 242.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 249.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 256.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 263.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 270.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 277.79,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 283.65,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 290.65,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 297.65,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 304.65,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 311.65,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 318.65,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 325.65,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 332.65,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 339.65,
+   "name": "paper",
+   "gain": -17
+  },
+  {
+   "t": 346.65,
+   "name": "paper",
+   "gain": -17
+  }
+ ]
+}
