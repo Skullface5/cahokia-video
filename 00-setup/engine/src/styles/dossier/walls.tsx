@@ -45,11 +45,11 @@ const CellView: React.FC<{ c: Cell; x: number; y: number; size: number; t0: numb
       overflow: "hidden",
     }}>
       <Img src={staticFile("paper.jpg")} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", opacity: 0.5, mixBlendMode: "multiply" }} />
-      <Img src={staticFile(animating ? prev : src)} style={{ position: "absolute", inset: b, width: size - 2 * b, height: size - 2 * b, objectFit: "cover", filter: "contrast(1.05)" }} />
+      <Img src={staticFile(animating ? prev : src)} style={{ position: "absolute", inset: b, width: size - 2 * b, height: size - 2 * b, objectFit: "cover", filter: "sepia(0.16) contrast(1.06) saturate(0.9) brightness(1.03)" }} />
       {animating ? (
         <Img src={staticFile(src)} style={{
           position: "absolute", left: b, top: b, width: size - 2 * b, height: size - 2 * b, objectFit: "cover",
-          filter: "contrast(1.06)", transform: `translateY(${(1 - np) * (size - 2 * b)}px)`,
+          filter: "sepia(0.16) contrast(1.06) saturate(0.9) brightness(1.03)", transform: `translateY(${(1 - np) * (size - 2 * b)}px)`,
           boxShadow: "0 -10px 24px rgba(0,0,0,0.6)",
         }} />
       ) : null}

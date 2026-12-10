@@ -27,9 +27,12 @@ export const ChapterView: React.FC<{ ch: Chap }> = ({ ch }) => {
               keys={[{ t: 0, x: p.pos[0], y: p.pos[1], s: 1, r: p.r }]} t0={p.t} />
           ))}
           {(ch.tapes ?? []).map((tp, i) => (
-            <TypeLabel key={"t" + i} text={tp.text} t={tp.t} cps={30} size={tp.size}
-              style={{ left: tp.x, top: tp.y, transform: "translateX(-50%)",
-                ...(tp.color === "red" ? { background: T.color.red, color: "#f6eee0" } : {}) }} />
+            <TypeLabel key={"t" + i} text={tp.text} t={tp.t} cps={30} size={tp.size} bar={false}
+              style={{ left: tp.x, top: tp.y, transform: "translateX(-50%) rotate(-0.6deg)",
+                background: tp.color === "red" ? T.color.red : T.color.paper,
+                color: tp.color === "red" ? "#f6eee0" : T.color.ink,
+                border: "1px solid rgba(0,0,0,0.28)", padding: "10px 22px",
+                boxShadow: "0 6px 18px rgba(0,0,0,0.62)" }} />
           ))}
         </WorldCam>
       </Gate>
