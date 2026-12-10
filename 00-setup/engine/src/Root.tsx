@@ -20,6 +20,7 @@ export const Root: React.FC = () => {
   <Composition id="GreatPyramid" component={GreatPyramidVideo} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(GreatPyramidDur * 30)} />
   <Composition id="GobekliTepe" component={GobekliTepeVideo} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(GobekliTepeDur * 30)} />
   <Composition id="FallOfRome" component={FallOfRomeVideo} width={1920} height={1080} fps={30} durationInFrames={Math.ceil(FallOfRomeDur * 30)} />
-    </>
+      <Composition id="RomeTest" component={RomeTestVideo} width={1920} height={1080} fps={30} durationInFrames={2340} />
+</>
   );
 };

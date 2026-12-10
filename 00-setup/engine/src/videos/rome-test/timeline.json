@@ -1,0 +1,788 @@
+{
+ "fps": 30,
+ "duration": 78.0,
+ "ev": {
+  "t1": {
+   "kind": "type",
+   "t": 0.42,
+   "text": "FOUR HUNDRED AND SEVENTY SIX",
+   "cps": 30,
+   "ding": true
+  },
+  "t2": {
+   "kind": "type",
+   "t": 2.09,
+   "text": "LAST ROMAN EMPEROR IN THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t3": {
+   "kind": "type",
+   "t": 11.9,
+   "text": "JUST LIKE THAT THE ROMAN",
+   "cps": 30,
+   "ding": true
+  },
+  "t4": {
+   "kind": "type",
+   "t": 15.49,
+   "text": "DATE EVERY SCHOOLBOOK CIRCLES THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t5": {
+   "kind": "type",
+   "t": 19.48,
+   "text": "END OF THE ANCIENT WORLD",
+   "cps": 30,
+   "ding": true
+  },
+  "t6": {
+   "kind": "type",
+   "t": 25.33,
+   "text": "ONE OF THE MOST FAMOUS",
+   "cps": 30,
+   "ding": true
+  },
+  "t7": {
+   "kind": "type",
+   "t": 28.56,
+   "text": "ONLY ONE PROBLEM WITH THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t8": {
+   "kind": "type",
+   "t": 33.52,
+   "text": "HAPPENED",
+   "cps": 30,
+   "ding": true
+  },
+  "t9": {
+   "kind": "type",
+   "t": 34.99,
+   "text": "ALMOST NOBODY LIVING INSIDE THE",
+   "cps": 30,
+   "ding": true
+  },
+  "t10": {
+   "kind": "type",
+   "t": 41.85,
+   "text": "FOUR SEVENTY SIX THE WESTERN",
+   "cps": 30,
+   "ding": true
+  },
+  "t11": {
+   "kind": "type",
+   "t": 47.56,
+   "text": "EMPERORS CAME AND WENT PUT",
+   "cps": 30,
+   "ding": true
+  },
+  "t12": {
+   "kind": "type",
+   "t": 57.2,
+   "text": "ARMY SUPPOSEDLY DEFENDING ROME WAS",
+   "cps": 30,
+   "ding": true
+  },
+  "t13": {
+   "kind": "type",
+   "t": 63.53,
+   "text": "REAL POWER DID NOT SIT",
+   "cps": 30,
+   "ding": true
+  },
+  "t14": {
+   "kind": "type",
+   "t": 66.66,
+   "text": "SAT WITH THE WARLORDS WHO",
+   "cps": 30,
+   "ding": true
+  },
+  "t15": {
+   "kind": "type",
+   "t": 68.45,
+   "text": "ODOACER TOOK OVER HE DID",
+   "cps": 30,
+   "ding": true
+  },
+  "t16": {
+   "kind": "type",
+   "t": 74.93,
+   "text": "TOOK THE IMPERIAL REGALIA THE",
+   "cps": 30,
+   "ding": true
+  }
+ },
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "projector",
+   "gain": -31,
+   "loop": true
+  },
+  {
+   "t": 0.0,
+   "name": "ambience00",
+   "gain": -34,
+   "loop": true
+  },
+  {
+   "t": 0.42,
+   "name": "accents01",
+   "gain": -14
+  },
+  {
+   "t": 2.09,
+   "name": "accents02",
+   "gain": -14
+  },
+  {
+   "t": 11.9,
+   "name": "accents03",
+   "gain": -14
+  },
+  {
+   "t": 0.05,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 0.09,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 0.12,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 0.16,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 15.49,
+   "name": "accents04",
+   "gain": -14
+  },
+  {
+   "t": 19.48,
+   "name": "accents05",
+   "gain": -14
+  },
+  {
+   "t": 25.33,
+   "name": "accents06",
+   "gain": -14
+  },
+  {
+   "t": 13.05,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 14.24,
+   "name": "transitions08",
+   "gain": -19
+  },
+  {
+   "t": 15.19,
+   "name": "transitions15",
+   "gain": -19
+  },
+  {
+   "t": 16.41,
+   "name": "transitions00",
+   "gain": -19
+  },
+  {
+   "t": 17.51,
+   "name": "transitions08",
+   "gain": -19
+  },
+  {
+   "t": 19.09,
+   "name": "transitions19",
+   "gain": -19
+  },
+  {
+   "t": 20.58,
+   "name": "transitions07",
+   "gain": -19
+  },
+  {
+   "t": 21.92,
+   "name": "transitions16",
+   "gain": -19
+  },
+  {
+   "t": 23.34,
+   "name": "transitions03",
+   "gain": -19
+  },
+  {
+   "t": 24.8,
+   "name": "transitions13",
+   "gain": -19
+  },
+  {
+   "t": 26.32,
+   "name": "transitions01",
+   "gain": -19
+  },
+  {
+   "t": 12.95,
+   "name": "impacts01",
+   "gain": -14
+  },
+  {
+   "t": 12.98,
+   "name": "transitions04",
+   "gain": -20
+  },
+  {
+   "t": 28.56,
+   "name": "accents07",
+   "gain": -14
+  },
+  {
+   "t": 33.52,
+   "name": "accents08",
+   "gain": -14
+  },
+  {
+   "t": 34.99,
+   "name": "accents09",
+   "gain": -14
+  },
+  {
+   "t": 27.05,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 27.09,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 28.76,
+   "name": "transitions12",
+   "gain": -19
+  },
+  {
+   "t": 30.54,
+   "name": "transitions01",
+   "gain": -19
+  },
+  {
+   "t": 32.67,
+   "name": "transitions16",
+   "gain": -19
+  },
+  {
+   "t": 35.21,
+   "name": "transitions11",
+   "gain": -19
+  },
+  {
+   "t": 37.88,
+   "name": "transitions07",
+   "gain": -19
+  },
+  {
+   "t": 28.23,
+   "name": "transitions09",
+   "gain": -19
+  },
+  {
+   "t": 30.26,
+   "name": "transitions00",
+   "gain": -19
+  },
+  {
+   "t": 32.06,
+   "name": "transitions13",
+   "gain": -19
+  },
+  {
+   "t": 34.86,
+   "name": "transitions10",
+   "gain": -19
+  },
+  {
+   "t": 36.63,
+   "name": "transitions22",
+   "gain": -19
+  },
+  {
+   "t": 38.52,
+   "name": "transitions12",
+   "gain": -19
+  },
+  {
+   "t": 26.95,
+   "name": "impacts02",
+   "gain": -14
+  },
+  {
+   "t": 26.98,
+   "name": "transitions05",
+   "gain": -20
+  },
+  {
+   "t": 41.85,
+   "name": "accents10",
+   "gain": -14
+  },
+  {
+   "t": 47.56,
+   "name": "accents11",
+   "gain": -14
+  },
+  {
+   "t": 40.05,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 40.08,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 40.12,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 40.15,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 41.98,
+   "name": "transitions13",
+   "gain": -19
+  },
+  {
+   "t": 44.35,
+   "name": "transitions07",
+   "gain": -19
+  },
+  {
+   "t": 46.14,
+   "name": "transitions19",
+   "gain": -19
+  },
+  {
+   "t": 48.34,
+   "name": "transitions12",
+   "gain": -19
+  },
+  {
+   "t": 50.03,
+   "name": "transitions01",
+   "gain": -19
+  },
+  {
+   "t": 52.36,
+   "name": "transitions17",
+   "gain": -19
+  },
+  {
+   "t": 41.23,
+   "name": "transitions09",
+   "gain": -19
+  },
+  {
+   "t": 42.97,
+   "name": "transitions21",
+   "gain": -19
+  },
+  {
+   "t": 45.24,
+   "name": "transitions14",
+   "gain": -19
+  },
+  {
+   "t": 47.6,
+   "name": "transitions08",
+   "gain": -19
+  },
+  {
+   "t": 49.59,
+   "name": "transitions22",
+   "gain": -19
+  },
+  {
+   "t": 51.97,
+   "name": "transitions15",
+   "gain": -19
+  },
+  {
+   "t": 41.32,
+   "name": "transitions11",
+   "gain": -19
+  },
+  {
+   "t": 43.3,
+   "name": "transitions02",
+   "gain": -19
+  },
+  {
+   "t": 45.37,
+   "name": "transitions16",
+   "gain": -19
+  },
+  {
+   "t": 48.07,
+   "name": "transitions12",
+   "gain": -19
+  },
+  {
+   "t": 49.8,
+   "name": "transitions01",
+   "gain": -19
+  },
+  {
+   "t": 51.51,
+   "name": "transitions13",
+   "gain": -19
+  },
+  {
+   "t": 42.07,
+   "name": "transitions17",
+   "gain": -19
+  },
+  {
+   "t": 44.76,
+   "name": "transitions13",
+   "gain": -19
+  },
+  {
+   "t": 47.2,
+   "name": "transitions07",
+   "gain": -19
+  },
+  {
+   "t": 48.88,
+   "name": "transitions19",
+   "gain": -19
+  },
+  {
+   "t": 51.44,
+   "name": "transitions14",
+   "gain": -19
+  },
+  {
+   "t": 41.33,
+   "name": "transitions13",
+   "gain": -19
+  },
+  {
+   "t": 43.49,
+   "name": "transitions05",
+   "gain": -19
+  },
+  {
+   "t": 45.15,
+   "name": "transitions17",
+   "gain": -19
+  },
+  {
+   "t": 47.71,
+   "name": "transitions11",
+   "gain": -19
+  },
+  {
+   "t": 50.17,
+   "name": "transitions06",
+   "gain": -19
+  },
+  {
+   "t": 41.88,
+   "name": "transitions18",
+   "gain": -19
+  },
+  {
+   "t": 43.81,
+   "name": "transitions08",
+   "gain": -19
+  },
+  {
+   "t": 46.35,
+   "name": "transitions03",
+   "gain": -19
+  },
+  {
+   "t": 48.25,
+   "name": "transitions16",
+   "gain": -19
+  },
+  {
+   "t": 50.02,
+   "name": "transitions06",
+   "gain": -19
+  },
+  {
+   "t": 52.09,
+   "name": "transitions20",
+   "gain": -19
+  },
+  {
+   "t": 39.95,
+   "name": "impacts03",
+   "gain": -14
+  },
+  {
+   "t": 39.98,
+   "name": "transitions06",
+   "gain": -20
+  },
+  {
+   "t": 40.1,
+   "name": "battle00",
+   "gain": -22
+  },
+  {
+   "t": 41.0,
+   "name": "ambience02",
+   "gain": -30,
+   "loop": true
+  },
+  {
+   "t": 57.2,
+   "name": "accents12",
+   "gain": -14
+  },
+  {
+   "t": 63.53,
+   "name": "accents13",
+   "gain": -14
+  },
+  {
+   "t": 53.05,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 53.08,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 54.75,
+   "name": "transitions12",
+   "gain": -19
+  },
+  {
+   "t": 57.07,
+   "name": "transitions05",
+   "gain": -19
+  },
+  {
+   "t": 58.96,
+   "name": "transitions18",
+   "gain": -19
+  },
+  {
+   "t": 61.3,
+   "name": "transitions12",
+   "gain": -19
+  },
+  {
+   "t": 63.33,
+   "name": "transitions03",
+   "gain": -19
+  },
+  {
+   "t": 54.46,
+   "name": "transitions11",
+   "gain": -19
+  },
+  {
+   "t": 57.02,
+   "name": "transitions06",
+   "gain": -19
+  },
+  {
+   "t": 59.12,
+   "name": "transitions20",
+   "gain": -19
+  },
+  {
+   "t": 61.38,
+   "name": "transitions13",
+   "gain": -19
+  },
+  {
+   "t": 63.79,
+   "name": "transitions07",
+   "gain": -19
+  },
+  {
+   "t": 52.95,
+   "name": "impacts04",
+   "gain": -14
+  },
+  {
+   "t": 52.98,
+   "name": "transitions07",
+   "gain": -20
+  },
+  {
+   "t": 66.66,
+   "name": "accents14",
+   "gain": -14
+  },
+  {
+   "t": 68.45,
+   "name": "accents15",
+   "gain": -14
+  },
+  {
+   "t": 74.93,
+   "name": "accents16",
+   "gain": -14
+  },
+  {
+   "t": 65.55,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 65.58,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 65.62,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 65.66,
+   "name": "paper",
+   "gain": -12
+  },
+  {
+   "t": 67.58,
+   "name": "transitions14",
+   "gain": -19
+  },
+  {
+   "t": 69.3,
+   "name": "transitions03",
+   "gain": -19
+  },
+  {
+   "t": 71.29,
+   "name": "transitions17",
+   "gain": -19
+  },
+  {
+   "t": 73.55,
+   "name": "transitions10",
+   "gain": -19
+  },
+  {
+   "t": 75.18,
+   "name": "transitions21",
+   "gain": -19
+  },
+  {
+   "t": 76.97,
+   "name": "transitions11",
+   "gain": -19
+  },
+  {
+   "t": 67.41,
+   "name": "transitions14",
+   "gain": -19
+  },
+  {
+   "t": 69.77,
+   "name": "transitions07",
+   "gain": -19
+  },
+  {
+   "t": 72.45,
+   "name": "transitions03",
+   "gain": -19
+  },
+  {
+   "t": 74.96,
+   "name": "transitions21",
+   "gain": -19
+  },
+  {
+   "t": 76.92,
+   "name": "transitions11",
+   "gain": -19
+  },
+  {
+   "t": 67.01,
+   "name": "transitions12",
+   "gain": -19
+  },
+  {
+   "t": 69.51,
+   "name": "transitions07",
+   "gain": -19
+  },
+  {
+   "t": 71.57,
+   "name": "transitions21",
+   "gain": -19
+  },
+  {
+   "t": 73.35,
+   "name": "transitions10",
+   "gain": -19
+  },
+  {
+   "t": 76.0,
+   "name": "transitions06",
+   "gain": -19
+  },
+  {
+   "t": 67.37,
+   "name": "transitions16",
+   "gain": -19
+  },
+  {
+   "t": 69.64,
+   "name": "transitions08",
+   "gain": -19
+  },
+  {
+   "t": 72.18,
+   "name": "transitions03",
+   "gain": -19
+  },
+  {
+   "t": 74.32,
+   "name": "transitions18",
+   "gain": -19
+  },
+  {
+   "t": 76.6,
+   "name": "transitions11",
+   "gain": -19
+  },
+  {
+   "t": 65.45,
+   "name": "impacts05",
+   "gain": -14
+  },
+  {
+   "t": 65.48,
+   "name": "transitions08",
+   "gain": -20
+  }
+ ]
+}
